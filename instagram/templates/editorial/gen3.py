@@ -12,7 +12,7 @@ def carousel(label,items,cta_title,cta_hl,cta_body):
     out.append(('style="--b:var(--o);color:var(--p)"',f'''<div class="a m" style="top:80px;right:80px;font-size:22px">0{N} / 0{N}</div>
 <div class="a T" style="top:240px;left:80px;right:80px;font-size:128px;--hc:var(--k)">{cta_title} <span class="hl">{cta_hl}</span></div>
 <div class="a" style="top:720px;left:80px;right:80px;font-family:Bd;font-size:48px;line-height:1.35">{cta_body}</div>
-<div class="a" style="bottom:80px;left:80px">{STAR.format(w=110,c="#E9B800")}</div><div class="a m" style="bottom:110px;right:80px;font-size:22px">@arsia_studio</div>'''))
+<div class="a m" style="bottom:110px;right:80px;font-size:22px">@arsia_studio</div>'''))
     return out
 C={
 '2026-12-17':carousel('Stratégie · cible',[
